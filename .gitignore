@@ -1,0 +1,47 @@
+# Data and Results
+results/
+*.csv
+*.tsv
+*.json
+
+# Large files
+*.png
+*.jpg
+*.pdf
+*.html
+
+# Temporary files
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment
+venv/
+env/
+.env
